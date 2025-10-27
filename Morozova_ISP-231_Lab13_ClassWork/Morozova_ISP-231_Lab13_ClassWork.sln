@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Morozova_ISP-231_Lab13_ClassWork", "Morozova_ISP-231_Lab13_ClassWork\Morozova_ISP-231_Lab13_ClassWork.csproj", "{D2058BC7-2DA5-40F2-AE18-247247F93B7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoApp", "ToDoApp\ToDoApp.csproj", "{39BE2D9A-41BA-495E-A63F-47CFD95D8092}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2058BC7-2DA5-40F2-AE18-247247F93B7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2058BC7-2DA5-40F2-AE18-247247F93B7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2058BC7-2DA5-40F2-AE18-247247F93B7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2058BC7-2DA5-40F2-AE18-247247F93B7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39BE2D9A-41BA-495E-A63F-47CFD95D8092}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39BE2D9A-41BA-495E-A63F-47CFD95D8092}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39BE2D9A-41BA-495E-A63F-47CFD95D8092}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39BE2D9A-41BA-495E-A63F-47CFD95D8092}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C15040D1-3F59-4DF9-BA46-DFB67EF7B7B8}
+	EndGlobalSection
+EndGlobal
